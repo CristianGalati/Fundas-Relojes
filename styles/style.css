@@ -1,0 +1,128 @@
+
+body {
+    background-color: rgb(4, 72, 83);
+    color: white;
+    height: 100%;
+    box-sizing: border-box;
+    }
+
+.header {
+    padding: 2% 0% 0% 10%;
+}
+
+.header-menu {
+    display: flex;
+    gap: 80px;
+}
+
+.header-menu-link {
+    font-size: 1.13rem;
+    text-decoration: none;
+    color: lightblue;
+}
+
+.parrafo-destaque {
+    color: blue;
+}
+
+.presentacion {
+    display: flex;
+    align-items: center;
+    margin: 1%;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+<style>
+    .imagen-redimensionada {
+        width: 500px;
+        height: auto;
+}
+</style>
+
+.presentacion-contenido {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.presentacion-contenido-titulo {
+    font-size: 2.25rem;
+    display: flex;
+}
+
+.presentacion-contenido-texto {
+    font-size: 1.5rem;
+}
+
+.presentacion-contenido-texto-carac {
+    font-size: 1.3rem;
+}
+
+.contenedor-fotos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.presentacion-enlaces-subtitulo {
+    font-size: 1.5rem;
+    margin-top: 8rem;
+}
+
+.presentacion-enlaces {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.presentacion-enlace-link {
+    width: 20%;
+    text-align: center;
+    padding: 10px 0;
+    border-radius: 10px;
+    font-family: "montserrat", "sant-serif";
+    font-size: 1.13rem;
+    text-decoration: none;
+    color: lightblue;
+    border: 2px solid;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.presentacion-enlace-link:hover {
+    background-color: grey;
+}
+
+.footer {
+    margin-top: 17rem;
+    background-color: cadetblue;
+    padding: 2px;
+    color: black;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+@media (max-width: 1000px) {
+
+    .header {
+        padding: 10%;
+    }
+
+    .header-menu {
+        justify-content: center;
+    }
+
+    .presentacion {
+        flex-direction: column-reverse;
+        padding: 5%;
+    }
+
+    .presentacion-contenido {
+        width: auto;
+    }
+}
